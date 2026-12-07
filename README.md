@@ -32,6 +32,8 @@ ${\textsf{\color{#EB7F31} ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎eng ‎
 ${\textsf{\color{#EB7F31}pony town's davesprite and jadesprite's biggest fan}}$ ‎‎ ‎‎‎ ‎‎‎ [₁](https://github.com/pt-hall-of-media) [₂](https://github.com/daggerstruckmage) [₃](https://github.com/THE-TEMPIST) [₄](https://github.com/pt-everypony) [₅](https://github.com/kaotown)
 </div>
 
+<div align="center">
+
 <details>
 
 <summary>${\textsf{\color{#EB7F31}oomfies ‎‎ ‎‎‎ ‎‎‎ cont.‎‎‎}}$</summary>
